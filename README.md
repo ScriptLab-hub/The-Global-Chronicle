@@ -4,7 +4,7 @@
 
 ## Author & Assignment Information
 
-*   **Author**: Zafar Kamran
+*   **Author**: Kamran Zafar
 *   **Project**: Created for a SMIT (Saylani Mass IT Training) program assignment.
 
 ---
