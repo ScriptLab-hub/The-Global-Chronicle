@@ -1,0 +1,112 @@
+{
+  "articles": {
+    "World News": [
+      {
+        "headline": "Global Leaders Convene for Climate Summit in Geneva",
+        "byline": "By Elena Petrova, International Correspondent",
+        "category": "World News",
+        "summary": "Leaders from over 50 nations have gathered in Geneva to discuss urgent actions on climate change, with a focus on reducing carbon emissions and funding green initiatives.",
+        "content": "The annual Global Climate Summit kicked off today in Geneva, Switzerland, drawing heads of state and top diplomats from around the world. The primary agenda is to accelerate efforts to combat climate change, following recent reports of record-high global temperatures.\n\nKey topics include the phasing out of fossil fuels, investment in renewable energy sources like solar and wind, and financial aid for developing nations disproportionately affected by climate-related disasters. Tensions are expected to rise during negotiations over carbon credit markets and the specific commitments required from major industrial economies.\n\nUN Secretary-General António Guterres opened the summit with a stark warning, stating, 'The era of global warming has ended; the era of global boiling has arrived. We have a choice: collective action or collective suicide. It is that simple.'",
+        "isFeatured": true
+      },
+      {
+        "headline": "New Trade Agreement Signed Between South American Nations",
+        "byline": "By Ricardo Morales, Economics Editor",
+        "category": "World News",
+        "summary": "A historic trade pact aimed at boosting economic cooperation and reducing tariffs has been signed by five major South American countries.",
+        "content": "In a landmark move, Brazil, Argentina, Chile, Colombia, and Peru have signed the 'Andean-Mercosur Integration Pact.' The agreement is expected to create one of the largest free-trade zones in the world, streamlining commerce and encouraging cross-border investment. The pact will reduce tariffs on over 90% of goods traded between the member states over the next five years.",
+        "isFeatured": false
+      }
+    ],
+    "Technology": [
+      {
+        "headline": "Quantum Computing Breakthrough Promises to Revolutionize Data Security",
+        "byline": "By Alex Rivera, Technology Correspondent",
+        "category": "Technology",
+        "summary": "Researchers at a leading tech institute have announced a major breakthrough in quantum computing that could make current encryption methods obsolete within a decade.",
+        "content": "A team of physicists and computer scientists has successfully demonstrated a stable 256-qubit quantum processor, a significant leap forward from previous models. This new processor is capable of breaking complex cryptographic codes that would take classical supercomputers thousands of years to solve.\n\nThe development has sent ripples through the cybersecurity industry. While it opens doors for unprecedented computational power in fields like medicine and materials science, it also poses a severe threat to the security of global financial and communication systems. Governments and corporations are now in a race to develop 'quantum-resistant' encryption standards before the technology becomes widespread.",
+        "isFeatured": true
+      },
+      {
+        "headline": "AI-Powered Personal Assistants Becoming More Human-Like",
+        "byline": "By Susan Lee, AI Reporter",
+        "category": "Technology",
+        "summary": "The latest generation of AI assistants can now understand context, emotion, and nuance, making interactions more natural and intuitive than ever before.",
+        "content": "Tech giants are rolling out updates to their AI-powered personal assistants, featuring advanced natural language processing models. These new AIs can maintain conversational flow, recall previous interactions, and even detect sarcasm and emotional tone in a user's voice. The goal is to move beyond simple command-and-response interactions to create a truly helpful and empathetic digital companion.",
+        "isFeatured": false
+      },
+      {
+        "headline": "Lab-Grown Meat Startup Receives FDA Approval",
+        "byline": "By David Chen, Health & Science Writer",
+        "category": "Technology",
+        "summary": "A San Francisco-based startup has become the first company to receive full FDA approval to sell its lab-grown chicken directly to consumers.",
+        "content": "After years of research and development, 'Future Meats Inc.' has cleared the final regulatory hurdle to bring its cultivated chicken to the market. The product is grown from animal cells in a bioreactor, a process that proponents say is more sustainable and ethical than traditional farming. The company plans to launch its product in select high-end restaurants later this year.",
+        "isFeatured": false
+      }
+    ],
+    "Sports": [
+      {
+        "headline": "Underdogs Triumph in a Stunning Champions League Final",
+        "byline": "By Johnathan Miller, Sports Analyst",
+        "category": "Sports",
+        "summary": "In a dramatic turn of events, the underdog team clinched the Champions League trophy with a last-minute goal, concluding a fairytale season.",
+        "content": "The world of football is in shock after a thrilling Champions League final that saw the underdog team, who were fighting relegation in their domestic league just two seasons ago, defeat the reigning champions. The match was a tense, back-and-forth affair, decided in the 93rd minute by a spectacular long-range strike from their star forward. The victory is being hailed as one of the greatest upsets in the history of the sport.",
+        "isFeatured": true
+      }
+    ],
+    "Business": [
+      {
+        "headline": "Global Stock Markets React to New Inflation Data",
+        "byline": "By Marcus Finch, Financial Analyst",
+        "category": "Business",
+        "summary": "Major stock indices saw significant volatility after the release of new inflation figures, raising questions about future interest rate hikes.",
+        "content": "Global financial markets experienced a turbulent day of trading following the announcement that inflation has risen higher than analysts' expectations. The Dow Jones Industrial Average fell by 2%, while the FTSE 100 in London saw similar declines. Investors are concerned that central banks will be forced to implement more aggressive interest rate hikes to curb rising prices, potentially slowing down economic growth.\n\n'The market is pricing in a higher probability of a recession,' said one senior economist. 'All eyes are now on the Federal Reserve's next meeting.' The technology and consumer discretionary sectors were hit hardest, while energy stocks saw modest gains due to rising oil prices.",
+        "isFeatured": true
+      },
+      {
+        "headline": "Tech Giant Announces Entry into Electric Vehicle Market",
+        "byline": "By Sarah Jenkins, Automotive Reporter",
+        "category": "Business",
+        "summary": "A leading technology company has officially announced its ambitious plan to produce a fully autonomous electric vehicle by 2028, shaking up the auto industry.",
+        "content": "In a move that has been rumored for years, tech behemoth 'Innovate Corp' has confirmed it is entering the highly competitive electric vehicle (EV) market. The company unveiled a sleek concept car, codenamed 'Project Titan,' and announced a target production date of 2028. The vehicle promises full self-driving capabilities and a revolutionary battery design. The announcement sent shockwaves through the automotive industry, with shares of traditional car manufacturers falling on the news.",
+        "isFeatured": false
+      }
+    ],
+    "Arts & Culture": [
+      {
+        "headline": "Lost Painting by Renaissance Master Discovered in an Attic",
+        "byline": "By Isabella Rossi, Arts Correspondent",
+        "category": "Arts & Culture",
+        "summary": "A previously unknown masterpiece, believed to be the work of a 16th-century Renaissance artist, has been discovered in a dusty attic in rural France.",
+        "content": "Art historians are celebrating the discovery of what appears to be a lost masterpiece. The painting, a stunning portrait of a noblewoman, was found by a family while clearing out their ancestral home. Preliminary analysis suggests it was painted by a renowned artist from the Florentine school. 'This is the kind of discovery that happens once in a generation,' said a curator from the Louvre Museum. 'It's a breathtaking piece that will rewrite parts of art history.' The painting is expected to be valued at tens of millions of dollars.",
+        "isFeatured": true
+      },
+      {
+        "headline": "Virtual Reality Concerts: The Future of Live Music?",
+        "byline": "By Ben Carter, Music Critic",
+        "category": "Arts & Culture",
+        "summary": "Major artists are embracing virtual reality, hosting immersive digital concerts that allow fans from around the world to experience live music from their living rooms.",
+        "content": "The music industry is undergoing a digital transformation with the rise of virtual reality (VR) concerts. These events allow fans to don a VR headset and be transported to a virtual venue, where they can see their favorite artists perform as digital avatars. The experience offers a new level of immersion, with interactive elements and social features that mimic a real-life concert. While some critics argue it can't replace the energy of a live crowd, many see it as a powerful new way to connect artists with a global audience.",
+        "isFeatured": false
+      }
+    ],
+    "Science": [
+      {
+        "headline": "Breakthrough in Fusion Energy: Net Positive Energy Achieved",
+        "byline": "By Dr. Evelyn Reed, Science Editor",
+        "category": "Science",
+        "summary": "Scientists at a national laboratory have successfully produced a fusion reaction that generated more energy than it consumed, a landmark achievement in the quest for clean energy.",
+        "content": "In a historic moment for science, researchers have announced a major breakthrough in nuclear fusion. For the first time, a controlled fusion reaction has achieved 'net energy gain,' meaning it produced more energy than the laser energy used to start it. This milestone has been a long-sought goal for decades and is a critical step toward developing fusion power plants, which could one day provide a near-limitless source of clean, carbon-free energy. 'This is a monumental step forward for humanity,' stated the lead scientist on the project.",
+        "isFeatured": true
+      },
+      {
+        "headline": "New Exoplanet with Water Vapor Detected by James Webb Telescope",
+        "byline": "By Kenji Tanaka, Astronomy Writer",
+        "category": "Science",
+        "summary": "The James Webb Space Telescope has detected clear signs of water vapor in the atmosphere of a rocky exoplanet located in its star's habitable zone.",
+        "content": "Astronomers are buzzing with excitement after the James Webb Space Telescope delivered compelling evidence of water vapor on an exoplanet just 40 light-years away. The planet, named 'WJ-101b,' is a 'super-Earth' that orbits within its star's habitable zone, the region where conditions might be right for liquid water to exist on the surface. While the presence of water doesn't guarantee life, it is a crucial ingredient and makes this planet a prime target for future observation in the search for life beyond Earth.",
+        "isFeatured": false
+      }
+    ]
+  }
+}

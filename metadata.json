@@ -1,0 +1,5 @@
+{
+  "name": "The Global Chronicle",
+  "description": "A dynamic newspaper website that generates the latest news articles on various topics using the Gemini API.",
+  "requestFramePermissions": []
+}
